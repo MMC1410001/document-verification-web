@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Mac system files
+.DS_Store
+
+# Git
+.git
+.gitignore
+
+# IDE/editor files
+.vscode/
+*.swp
+*.sublime*
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Docker & build artifacts
+Dockerfile
+docker-compose.yaml
+*.env
+
+# Logs
+*.log
+
+# Test files (optional)
+tests/
